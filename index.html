@@ -39,6 +39,9 @@
   footer { text-align:center; color:#5f716e; font-size:13px; padding:24px 0 40px; }
   footer a { color:var(--muted); }
   .ver { color:var(--muted); font-size:13px; text-align:center; margin-top:-8px; margin-bottom:12px; }
+  button.btn { width:100%; border:0; cursor:pointer; font-family:inherit; }
+  .copy { background:#1d2e2c; border:1px solid #33a89c; margin-top:-4px; }
+  .copy.ok { background:var(--accent); }
 </style>
 </head>
 <body>
@@ -68,7 +71,8 @@
     <article class="card" id="firestick">
       <h2>📺 Fire Stick e Android TV</h2>
       <p class="sub">Fire TV, Google TV, TCL, Philips, Sony, Mi Box…</p>
-      <code class="big">rodsilva0000.github.io/youtv/tv</code>
+      <code class="big" id="tvlink">rodsilva0000.github.io/youtv/tv</code>
+      <button class="btn copy" type="button" onclick="copiarLink(this)">📋 Copiar endereço</button>
       <ol>
         <li>Instale o app <b>Downloader</b> (grátis, ícone laranja): no Fire Stick pela busca da tela inicial; na Android TV pela <b>Play Store</b>.</li>
         <li>Libere a instalação de apps do Downloader:
@@ -106,5 +110,15 @@
 <footer>
   YouTV · <a href="privacidade.html">Política de privacidade</a>
 </footer>
+<script>
+function copiarLink(b) {
+  var t = document.getElementById('tvlink').textContent;
+  function ok() { b.textContent = '✅ Copiado!'; b.classList.add('ok');
+    setTimeout(function(){ b.textContent = '📋 Copiar endereço'; b.classList.remove('ok'); }, 2500); }
+  function velho() { var a = document.createElement('textarea'); a.value = t; a.style.position = 'fixed'; a.style.opacity = '0';
+    document.body.appendChild(a); a.select(); try { document.execCommand('copy'); ok(); } catch (e) {} a.remove(); }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(ok, velho); else velho();
+}
+</script>
 </body>
 </html>
