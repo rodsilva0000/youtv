@@ -38,6 +38,8 @@
   .step p { margin:6px 0; font-size:16px; color:#d5dedc; }
 
   .addr { display:block; text-align:center; font-family:ui-monospace,Menlo,monospace; font-size:clamp(13px,4vw,21px); font-weight:700; color:var(--orange); background:#0b1514; border:2px dashed #3b5a55; border-radius:12px; padding:14px 6px; margin:10px 0; white-space:nowrap; }
+  .code { display:block; text-align:center; font-family:ui-monospace,Menlo,monospace; font-size:clamp(40px,13vw,60px); font-weight:800; letter-spacing:4px; color:var(--orange); background:#0b1514; border:2px solid var(--orange); border-radius:14px; padding:10px 6px; margin:10px 0; }
+  .ou { font-size:14px; color:#9fb3b0; margin-top:16px; }
   .btn { display:block; width:100%; text-align:center; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; font-size:18px; padding:15px; border-radius:12px; border:0; cursor:pointer; font-family:inherit; margin:10px 0 4px; }
   .btn.alt { background:#1d2e2c; border:1px solid var(--accent); font-size:16px; padding:12px; }
   .btn.ok { background:var(--accent); }
@@ -86,10 +88,12 @@
     </div>
 
     <div class="step">
-      <h3><span class="num">2</span>Digite este endereço nele</h3>
+      <h3><span class="num">2</span>Digite este código nele</h3>
+      <span class="code">4494698</span>
+      <p>Abra o Downloader, digite o código no campo de endereço, aperte <b>Go</b> e depois <b>Instalar</b>. Pronto! 🎉</p>
+      <p class="ou">O código não funcionou? Digite este endereço no lugar:</p>
       <span class="addr" id="tvlink">rodsilva0000.github.io/youtv/tv</span>
       <button class="btn alt" type="button" onclick="copiar(this)">📋 Copiar endereço</button>
-      <p>Abra o Downloader, digite o endereço, aperte <b>Go</b> e depois <b>Instalar</b>. Pronto! 🎉</p>
     </div>
 
     <details>
