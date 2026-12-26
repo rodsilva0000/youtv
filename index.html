@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTV — baixe o app</title>
+<meta name="description" content="YouTV: player para a sua lista de TV, filmes e séries. Baixe para Android, Fire Stick e iPhone.">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:title" content="YouTV — baixe o app">
+<meta property="og:description" content="Android, Fire Stick e iPhone.">
+<meta property="og:image" content="https://rodsilva0000.github.io/youtv/img/icone.png">
+<style>
+  :root { --accent:#33a89c; --orange:#f39a2b; --bg:#07100f; --card:#121a19; --text:#f2f5f4; --muted:#9fb0ad; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+  header { padding:48px 0 24px; text-align:center; background:radial-gradient(ellipse at top, #12332f 0%, var(--bg) 70%); }
+  header img.logo { width:112px; height:112px; border-radius:26px; box-shadow:0 10px 40px rgba(51,168,156,.35); }
+  h1 { font-size:44px; margin:16px 0 4px; letter-spacing:-.5px; }
+  h1 .you { color:#fff; } h1 .tv { color:var(--orange); }
+  .lead { color:var(--muted); font-size:18px; margin:0 auto; max-width:560px; }
+  .shot { display:block; width:100%; max-width:820px; margin:32px auto 0; border-radius:14px; border:1px solid #1f2b29; box-shadow:0 20px 60px rgba(0,0,0,.6); }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:18px; margin:44px 0; }
+  .card { background:var(--card); border:1px solid #1f2b29; border-radius:18px; padding:24px; display:flex; flex-direction:column; }
+  .card h2 { margin:0 0 4px; font-size:22px; display:flex; align-items:center; gap:10px; }
+  .card .sub { color:var(--muted); margin:0 0 16px; font-size:14px; }
+  .btn { display:block; text-align:center; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; font-size:17px; padding:14px 16px; border-radius:12px; margin-bottom:16px; }
+  .btn:hover { filter:brightness(1.1); }
+  ol { margin:0; padding-left:20px; color:#d5dedc; font-size:15px; }
+  ol li { margin-bottom:6px; }
+  code { background:#0b1514; border:1px solid #24413d; color:var(--orange); padding:2px 7px; border-radius:6px; font-size:15px; word-break:break-all; }
+  .big { display:block; text-align:center; font-size:20px; margin:4px 0 14px; padding:10px; }
+  .feat { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin:0 0 40px; }
+  .feat div { background:var(--card); border-radius:14px; padding:16px; font-size:15px; color:#d5dedc; border:1px solid #1f2b29; }
+  .feat b { color:#fff; display:block; margin-bottom:2px; }
+  .note { background:#0e1d1b; border:1px solid #24413d; border-radius:14px; padding:16px 18px; color:var(--muted); font-size:14px; margin-bottom:40px; }
+  footer { text-align:center; color:#5f716e; font-size:13px; padding:24px 0 40px; }
+  footer a { color:var(--muted); }
+  .ver { color:var(--muted); font-size:13px; text-align:center; margin-top:-8px; margin-bottom:12px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img class="logo" src="img/icone.png" alt="Ícone do YouTV">
+    <h1><span class="you">You</span><span class="tv">TV</span></h1>
+    <p class="lead">Assista a sua lista de canais, filmes e séries com uma cara de streaming: continuar assistindo, próximo episódio, busca por voz e janela flutuante.</p>
+    <img class="shot" src="img/tela.jpg" alt="Tela inicial do YouTV">
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="cards">
+    <article class="card" id="android">
+      <h2>🤖 Android</h2>
+      <p class="sub">Celular e tablet</p>
+      <a class="btn" href="https://github.com/rodsilva0000/youtv/releases/latest/download/YouTV-celular-tablet.apk">Baixar para Android</a>
+      <ol>
+        <li>Toque no botão acima e baixe o arquivo.</li>
+        <li>Abra o arquivo baixado (na notificação ou em <b>Downloads</b>).</li>
+        <li>Se pedir, permita <b>“Instalar apps desconhecidos”</b> para o navegador.</li>
+        <li>Se aparecer o aviso do Play Protect, toque em <b>“Instalar mesmo assim”</b>.</li>
+      </ol>
+    </article>
+
+    <article class="card" id="firestick">
+      <h2>🔥 Fire Stick</h2>
+      <p class="sub">Fire TV Stick e Fire TV</p>
+      <code class="big">rodsilva0000.github.io/youtv/tv</code>
+      <ol>
+        <li>Na tela inicial, busque e instale o app <b>Downloader</b> (grátis, ícone laranja).</li>
+        <li>Em <b>Configurações → Meu Fire TV → Opções do desenvolvedor</b>, ative <b>Instalar apps desconhecidos</b> para o Downloader.</li>
+        <li>Abra o Downloader, digite o endereço acima e toque em <b>Go</b>.</li>
+        <li>Quando terminar de baixar, toque em <b>Instalar</b>. Depois pode apagar o arquivo.</li>
+      </ol>
+      <p class="sub" style="margin-top:12px">Não aparece “Opções do desenvolvedor”? Vá em <b>Meu Fire TV → Sobre</b> e clique 7 vezes no nome do aparelho.</p>
+    </article>
+
+    <article class="card" id="iphone">
+      <h2>🍎 iPhone e iPad</h2>
+      <p class="sub">Pelo TestFlight, o app de testes da Apple</p>
+      <a class="btn" href="https://testflight.apple.com/join/hdfWAbB6">Instalar no iPhone</a>
+      <ol>
+        <li>Abra este site <b>no próprio iPhone</b> e toque no botão acima.</li>
+        <li>Se pedir, instale o <b>TestFlight</b> pela App Store.</li>
+        <li>Volte e toque de novo no botão, depois em <b>Aceitar</b> e <b>Instalar</b>.</li>
+        <li>As atualizações chegam pelo próprio TestFlight.</li>
+      </ol>
+    </article>
+  </section>
+
+  <section class="feat">
+    <div><b>▶️ Continuar assistindo</b>Volta de onde parou, com a barrinha de progresso.</div>
+    <div><b>⏭️ Próximo episódio</b>Pula os créditos e já começa o próximo.</div>
+    <div><b>🎤 Busca por voz</b>Fale o nome do filme, série ou canal.</div>
+    <div><b>🪟 Janela flutuante</b>Saia do app e o vídeo continua no canto da tela.</div>
+  </section>
+
+  <p class="note">O YouTV é só um player: ele não vem com canais, filmes ou séries. Para usar, entre com os dados da lista (Xtream) que você já tem com o seu provedor. Também tem o modo <b>“Experimentar grátis”</b> com conteúdo de demonstração.</p>
+</main>
+
+<footer>
+  YouTV · <a href="privacidade.html">Política de privacidade</a>
+</footer>
+</body>
+</html>
