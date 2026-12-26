@@ -57,6 +57,81 @@
   footer { text-align:center; color:#6c7f7c; font-size:13px; padding:6px 0 36px; }
   footer p { margin:0 0 8px; }
   footer a { color:var(--muted); }
+  /* animação da TV */
+  .demo { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:14px 14px 12px; margin-bottom:12px; }
+  .demo .lbl { font-size:14px; color:var(--muted); margin:0 0 8px; text-align:center; }
+  .tv { background:#000; border:6px solid #1c1c1c; border-bottom-width:8px; border-radius:10px; box-shadow:0 10px 30px rgba(0,0,0,.5); }
+  .tvfoot { width:28%; height:8px; margin:0 auto; background:#1c1c1c; border-radius:0 0 8px 8px; }
+  .scr { position:relative; aspect-ratio:16/9; overflow:hidden; container-type:inline-size; background:linear-gradient(160deg,#16223a,#0a0f1c); color:#fff; font-size:3.2cqw; border-radius:3px; }
+  .sc { position:absolute; inset:0; opacity:0; transition:opacity .35s; }
+  .sc.on { opacity:1; }
+  .f { outline:.6cqw solid #fff; outline-offset:.3cqw; transform:scale(1.08); transition:transform .2s, outline .2s; }
+  .p { transform:scale(.92) !important; filter:brightness(1.4); }
+  /* início */
+  .bar { display:flex; gap:3cqw; align-items:center; padding:3cqw 4cqw 2cqw; font-size:3cqw; color:#c9d3e6; }
+  .bar .it { padding:.6cqw 1.4cqw; border-radius:2cqw; }
+  .hero { margin:0 4cqw; height:24cqw; border-radius:1.6cqw; background:linear-gradient(110deg,#334a7a,#6a3d6e 60%,#a4553c); }
+  .tiles { display:flex; gap:2cqw; margin:3cqw 4cqw 0; }
+  .tiles i { flex:1; height:9cqw; border-radius:1.2cqw; background:#26334f; }
+  /* busca */
+  .sfield { margin:4cqw 6cqw 2.4cqw; background:#24304a; border-radius:1.2cqw; padding:1.6cqw 2cqw; display:flex; gap:1.4cqw; align-items:center; font-weight:700; letter-spacing:.2cqw; min-height:6.6cqw; }
+  .caret { display:inline-block; width:.35cqw; height:3.4cqw; background:#fff; animation:pisca 1s steps(2) infinite; }
+  @keyframes pisca { 50% { opacity:0; } }
+  .kb { display:grid; grid-template-columns:repeat(9,1fr); gap:.9cqw; margin:0 6cqw; }
+  .kb span { text-align:center; background:#1c263c; border-radius:.8cqw; padding:.7cqw 0; font-size:2.6cqw; color:#c9d3e6; }
+  .kb span.f { background:#fff; color:#111; outline:none; }
+  .result { display:flex; gap:2.4cqw; align-items:center; margin:2.6cqw 6cqw 0; opacity:0; transition:opacity .3s; }
+  .result.on { opacity:1; }
+  .dlicon { width:11cqw; height:11cqw; border-radius:1.8cqw; background:var(--orange); display:flex; align-items:center; justify-content:center; font-size:6cqw; font-weight:900; color:#fff; flex:none; }
+  .result b { display:block; font-size:3.4cqw; }
+  .result small { color:#9fb0c9; font-size:2.4cqw; }
+  .pill { display:inline-block; margin-left:2cqw; padding:.8cqw 2.6cqw; border-radius:5cqw; background:#2c3a58; font-weight:700; font-size:2.8cqw; vertical-align:middle; }
+  /* downloader */
+  .sc.dl { background:#24272c; display:flex; }
+  .side { width:13cqw; background:var(--orange); padding:4cqw 2.4cqw; display:flex; flex-direction:column; gap:3cqw; }
+  .side i { height:2.2cqw; border-radius:1cqw; background:rgba(255,255,255,.55); }
+  .dlmain { flex:1; padding:3.4cqw 5cqw; }
+  .dlhead { font-weight:800; font-size:3.6cqw; margin-bottom:2.6cqw; }
+  .dlhead span { color:var(--orange); }
+  .dlfield { background:#fff; color:#111; border-radius:.8cqw; padding:1.4cqw 2cqw; font-family:ui-monospace,Menlo,monospace; font-weight:800; font-size:4.4cqw; letter-spacing:.6cqw; min-height:7.4cqw; display:flex; align-items:center; }
+  .dlfield em { font-family:-apple-system,sans-serif; font-style:normal; font-weight:400; font-size:2.8cqw; letter-spacing:0; color:#888; }
+  .pad { display:grid; grid-template-columns:repeat(10,1fr); gap:1cqw; margin-top:2.8cqw; }
+  .pad span { text-align:center; background:#3a3e46; border-radius:.8cqw; padding:1.2cqw 0; font-weight:700; font-size:3cqw; }
+  .pad span.f { background:var(--orange); outline:none; }
+  .go { display:inline-block; margin-top:2.8cqw; padding:1.2cqw 6cqw; border-radius:.8cqw; background:#3a3e46; font-weight:800; font-size:3.4cqw; }
+  .dlg { position:absolute; left:22%; right:10%; top:30%; background:#33373e; border-radius:1.4cqw; padding:3cqw; text-align:center; box-shadow:0 2cqw 6cqw rgba(0,0,0,.6); opacity:0; transition:opacity .25s; }
+  .dlg.on { opacity:1; }
+  .pbar { height:1.8cqw; border-radius:1cqw; background:#55595f; overflow:hidden; margin:2cqw 0 1cqw; }
+  .pbar i { display:block; height:100%; width:0; background:var(--orange); }
+  .dlg small { color:#c9cdd3; font-size:2.6cqw; }
+  /* instalar */
+  .sc.inst { background:#101722; text-align:center; padding-top:6cqw; }
+  .sc.inst img, .sc.done img { width:15cqw; height:15cqw; border-radius:3cqw; }
+  .sc.inst b { display:block; font-size:4cqw; margin:1.4cqw 0 .6cqw; }
+  .sc.inst p { margin:0 0 3cqw; color:#c3cdda; font-size:3cqw; }
+  .ibtns { display:flex; justify-content:center; gap:4cqw; }
+  .ibtns span { min-width:20cqw; padding:1.4cqw 3cqw; border-radius:.8cqw; background:#2a3446; font-weight:700; font-size:3cqw; }
+  .ibtns span.f { background:#fff; color:#111; }
+  .sc.inst .pbar { width:46%; margin:2cqw auto 0; opacity:0; }
+  .sc.inst .pbar.on { opacity:1; }
+  .sc.inst .pbar i { background:var(--accent); }
+  /* pronto */
+  .sc.done { display:flex; flex-direction:column; align-items:center; justify-content:center; background:radial-gradient(circle at 50% 40%,#173d39,#07100f 70%); }
+  .sc.done img { width:20cqw; height:20cqw; border-radius:4cqw; box-shadow:0 0 6cqw rgba(51,168,156,.6); animation:pulo 1.6s ease-in-out infinite; }
+  .sc.done b { font-size:5.4cqw; margin-top:2.4cqw; }
+  .sc.done p { margin:.6cqw 0 0; color:#b9cbc8; font-size:3cqw; }
+  @keyframes pulo { 50% { transform:translateY(-1.6cqw); } }
+  /* legenda + controle */
+  .demo-cap { display:flex; align-items:center; gap:12px; margin-top:14px; min-height:58px; }
+  .demo-cap .num { flex:none; }
+  .demo-cap p { margin:0; font-size:17px; font-weight:700; line-height:1.3; }
+  .remote { flex:none; margin-left:auto; width:30px; height:58px; border-radius:15px; background:#2a2f33; border:1px solid #3d4448; display:flex; justify-content:center; padding-top:7px; }
+  .remote i { width:20px; height:20px; border-radius:50%; border:4px solid #555d62; background:#8b959a; position:relative; transition:background .1s, box-shadow .1s; }
+  .remote.p i { background:var(--orange); box-shadow:0 0 12px var(--orange); }
+  .dots { display:flex; justify-content:center; gap:8px; margin-top:10px; }
+  .dots button { width:10px; height:10px; padding:0; border-radius:50%; border:0; background:#34413f; cursor:pointer; }
+  .dots button.on { background:var(--orange); width:24px; border-radius:5px; }
+  @media (prefers-reduced-motion: reduce) { .sc, .f, .result, .dlg { transition:none; } .sc.done img { animation:none; } }
 </style>
 </head>
 <body>
@@ -77,6 +152,47 @@
   <section id="tv">
     <h2>📺 Na TV — 2 passos</h2>
 
+    <div class="demo" id="demo" aria-label="Animação mostrando como instalar o YouTV na TV pelo Downloader">
+      <p class="lbl">▶ Veja como é na TV</p>
+      <div class="tv"><div class="scr">
+        <div class="sc" data-sc="home">
+          <div class="bar"><span class="it" id="hBusca">🔍</span><span class="it">Início</span><span class="it">Filmes</span><span class="it">Apps</span></div>
+          <div class="hero"></div>
+          <div class="tiles"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="sc" data-sc="busca">
+          <div class="sfield">🔍 <span id="sTxt"></span><span class="caret"></span></div>
+          <div class="kb" id="kb"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span><span>I</span><span>J</span><span>K</span><span>L</span><span>M</span><span>N</span><span>O</span><span>P</span><span>Q</span><span>R</span><span>S</span><span>T</span><span>U</span><span>V</span><span>W</span><span>X</span><span>Y</span><span>Z</span><span>⌫</span></div>
+          <div class="result" id="sRes"><div class="dlicon">⬇</div><div><b>Downloader</b><small>AFTVnews · grátis</small></div><span class="pill" id="sBtn">Baixar</span></div>
+        </div>
+        <div class="sc dl" data-sc="dl">
+          <div class="side"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="dlmain">
+            <div class="dlhead">Downloader <span>⬇</span></div>
+            <div class="dlfield" id="dlCampo"><span id="dlTxt"></span><em id="dlPh">Digite uma URL ou código</em></div>
+            <div class="pad" id="pad"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span></div>
+            <span class="go" id="go">Go</span>
+          </div>
+          <div class="dlg" id="dlg"><b>Baixando o YouTV…</b><div class="pbar"><i id="dlBar"></i></div><small id="dlPct">0%</small></div>
+        </div>
+        <div class="sc inst" data-sc="inst">
+          <img src="img/icone.png" alt="">
+          <b>YouTV</b>
+          <p id="iMsg">Deseja instalar este app?</p>
+          <div class="ibtns"><span id="iEsq">Cancelar</span><span id="iDir">Instalar</span></div>
+          <div class="pbar" id="iBarra"><i id="iBar"></i></div>
+        </div>
+        <div class="sc done" data-sc="done">
+          <img src="img/icone.png" alt="">
+          <b>Pronto! 🎉</b>
+          <p>O YouTV já está na sua TV</p>
+        </div>
+      </div></div>
+      <div class="tvfoot"></div>
+      <div class="demo-cap"><span class="num" id="capN">1</span><p id="capT"></p><div class="remote" id="remote" title="Botão OK do controle"><i></i></div></div>
+      <div class="dots" id="dots"></div>
+    </div>
+
     <div class="step">
       <h3><span class="num">1</span>Instale o Downloader</h3>
       <p>Na TV, abra a busca 🔍, digite <b>Downloader</b> e instale o app (ícone laranja, grátis).</p>
@@ -89,11 +205,12 @@
 
     <div class="step">
       <h3><span class="num">2</span>Digite este código nele</h3>
-      <span class="code">4494698</span>
+      <span class="code" id="tvcode">4494698</span>
+      <button class="btn" type="button" onclick="copiar(this, 'tvcode')">📋 Copiar código</button>
       <p>Abra o Downloader, digite o código no campo de endereço, aperte <b>Go</b> e depois <b>Instalar</b>. Pronto! 🎉</p>
       <p class="ou">O código não funcionou? Digite este endereço no lugar:</p>
       <span class="addr" id="tvlink">rodsilva0000.github.io/youtv/tv</span>
-      <button class="btn alt" type="button" onclick="copiar(this)">📋 Copiar endereço</button>
+      <button class="btn alt" type="button" onclick="copiar(this, 'tvlink')">📋 Copiar endereço</button>
     </div>
 
     <details>
@@ -150,14 +267,102 @@ links.forEach(function (a) {
 var h = location.hash.slice(1);
 if (['tv', 'android', 'iphone', 'firestick'].indexOf(h) >= 0) mostrar(h === 'firestick' ? 'tv' : h, false);
 
-function copiar(b) {
-  var t = document.getElementById('tvlink').textContent;
+function copiar(b, id) {
+  var t = document.getElementById(id).textContent.trim(), rotulo = b.dataset.r || (b.dataset.r = b.textContent);
   function ok() { b.textContent = '✅ Copiado!'; b.classList.add('ok');
-    setTimeout(function () { b.textContent = '📋 Copiar endereço'; b.classList.remove('ok'); }, 2500); }
+    setTimeout(function () { b.textContent = rotulo; b.classList.remove('ok'); }, 2500); }
   function velho() { var a = document.createElement('textarea'); a.value = t; a.style.position = 'fixed'; a.style.opacity = '0';
     document.body.appendChild(a); a.select(); try { document.execCommand('copy'); ok(); } catch (e) {} a.remove(); }
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(ok, velho); else velho();
 }
+// animação: como instalar na TV
+(function () {
+  var demo = document.getElementById('demo'); if (!demo) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var CODIGO = '4494698';
+  var cenas = {}; demo.querySelectorAll('.sc').forEach(function (c) { cenas[c.dataset.sc] = c; });
+  var passos = [
+    ['Na tela inicial, vá até a lupa 🔍 e aperte OK', passo1],
+    ['Digite Downloader e baixe o app laranja', passo2],
+    ['Abra o Downloader e digite o código ' + CODIGO, passo3],
+    ['Aperte Go e espere baixar', passo4],
+    ['Aperte Instalar e depois Abrir', passo5],
+    ['Pronto! Agora é só assistir 🎉', passo6]
+  ];
+  var vez = 0, atual = 0, dots = $('dots');
+  passos.forEach(function (p, i) {
+    var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Passo ' + (i + 1));
+    b.onclick = function () { rodar(i); }; dots.appendChild(b);
+  });
+  function espera(ms, v) { return new Promise(function (ok, nao) { setTimeout(function () { v === vez ? ok() : nao(); }, ms); }); }
+  function cena(n) { for (var k in cenas) cenas[k].classList.toggle('on', k === n); }
+  function foco(el) { demo.querySelectorAll('.f').forEach(function (e) { e.classList.remove('f'); }); if (el) el.classList.add('f'); }
+  async function aperta(el, v) {
+    el && el.classList.add('p'); $('remote').classList.add('p');
+    await espera(260, v); el && el.classList.remove('p'); $('remote').classList.remove('p');
+  }
+  async function barra(el, ms, v, pct) {
+    for (var i = 0; i <= 20; i++) { el.style.width = (i * 5) + '%'; if (pct) pct.textContent = (i * 5) + '%'; await espera(ms / 20, v); }
+  }
+  function limpa() {
+    foco(null); $('sTxt').textContent = ''; $('sRes').classList.remove('on'); $('sBtn').textContent = 'Baixar';
+    $('dlTxt').textContent = ''; $('dlPh').style.display = ''; $('dlg').classList.remove('on'); $('dlBar').style.width = '0';
+    $('iMsg').textContent = 'Deseja instalar este app?'; $('iEsq').textContent = 'Cancelar'; $('iDir').textContent = 'Instalar';
+    $('iBarra').classList.remove('on'); $('iBar').style.width = '0'; $('remote').classList.remove('p');
+  }
+  async function passo1(v) {
+    cena('home'); await espera(700, v); foco($('hBusca')); await espera(900, v); await aperta($('hBusca'), v); await espera(400, v);
+  }
+  async function passo2(v) {
+    cena('busca'); await espera(500, v);
+    var teclas = $('kb').children, txt = 'DOWNLOADER';
+    for (var i = 0; i < txt.length; i++) {
+      var t = teclas[txt.charCodeAt(i) - 65]; foco(t); await espera(230, v); await aperta(t, v); $('sTxt').textContent += txt[i];
+    }
+    foco(null); $('sRes').classList.add('on'); await espera(600, v);
+    foco($('sBtn')); await espera(600, v); await aperta($('sBtn'), v);
+    $('sBtn').textContent = 'Baixando…'; await espera(1300, v);
+    $('sBtn').textContent = 'Abrir'; await espera(600, v); await aperta($('sBtn'), v); await espera(300, v);
+  }
+  async function passo3(v) {
+    cena('dl'); await espera(600, v); foco($('dlCampo')); await espera(600, v); await aperta($('dlCampo'), v);
+    $('dlPh').style.display = 'none';
+    var teclas = $('pad').children;
+    for (var i = 0; i < CODIGO.length; i++) {
+      var n = +CODIGO[i], t = teclas[n === 0 ? 9 : n - 1]; foco(t); await espera(330, v); await aperta(t, v);
+      $('dlTxt').textContent += CODIGO[i];
+    }
+    foco(null); await espera(700, v);
+  }
+  async function passo4(v) {
+    cena('dl'); $('dlPh').style.display = 'none'; $('dlTxt').textContent = CODIGO; await espera(300, v);
+    foco($('go')); await espera(700, v); await aperta($('go'), v); foco(null);
+    $('dlg').classList.add('on'); await barra($('dlBar'), 2200, v, $('dlPct')); await espera(500, v);
+  }
+  async function passo5(v) {
+    cena('inst'); await espera(500, v); foco($('iEsq')); await espera(700, v); foco($('iDir')); await espera(700, v); await aperta($('iDir'), v);
+    foco(null); $('iMsg').textContent = 'Instalando…'; $('iBarra').classList.add('on'); await barra($('iBar'), 1500, v);
+    $('iBarra').classList.remove('on'); $('iMsg').textContent = 'App instalado ✅'; $('iEsq').textContent = 'Concluído'; $('iDir').textContent = 'Abrir';
+    await espera(500, v); foco($('iDir')); await espera(700, v); await aperta($('iDir'), v); await espera(200, v);
+  }
+  async function passo6(v) { cena('done'); await espera(3200, v); }
+  async function rodar(i) {
+    var v = ++vez;
+    try {
+      for (;;) {
+        atual = i; limpa();
+        $('capN').textContent = i + 1; $('capT').textContent = passos[i][0];
+        Array.prototype.forEach.call(dots.children, function (d, k) { d.classList.toggle('on', k === i); });
+        await passos[i][1](v);
+        i = (i + 1) % passos.length;
+      }
+    } catch (e) { /* outro passo foi escolhido */ }
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { io.disconnect(); rodar(0); } });
+    io.observe(demo);
+  } else rodar(0);
+})();
 </script>
 </body>
 </html>
