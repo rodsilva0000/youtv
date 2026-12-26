@@ -42,6 +42,9 @@
   button.btn { width:100%; border:0; cursor:pointer; font-family:inherit; }
   .copy { background:#1d2e2c; border:1px solid #33a89c; margin-top:-4px; }
   .copy.ok { background:var(--accent); }
+  .stores { display:flex; gap:8px; flex-wrap:wrap; margin:8px 0 4px; }
+  .stores a { flex:1 1 140px; text-align:center; text-decoration:none; color:#fff; background:#1d2e2c; border:1px solid #f39a2b; border-radius:10px; padding:9px 10px; font-weight:600; font-size:14px; }
+  .hint { display:block; color:var(--muted); font-size:13px; }
 </style>
 </head>
 <body>
@@ -74,7 +77,12 @@
       <code class="big" id="tvlink">rodsilva0000.github.io/youtv/tv</code>
       <button class="btn copy" type="button" onclick="copiarLink(this)">📋 Copiar endereço</button>
       <ol>
-        <li>Instale o app <b>Downloader</b> (grátis, ícone laranja): no Fire Stick pela busca da tela inicial; na Android TV pela <b>Play Store</b>.</li>
+        <li>Instale o app <b>Downloader</b> (grátis, ícone laranja): no Fire Stick, busque “Downloader” na tela inicial; na Android TV, pela <b>Play Store</b>. Ou envie direto para a TV pelos botões:
+          <div class="stores">
+            <a href="https://www.amazon.com.br/s?k=Downloader+AFTVnews&amp;i=mobile-apps" target="_blank" rel="noopener">Downloader na Amazon</a>
+            <a href="https://play.google.com/store/apps/details?id=com.esaba.downloader&amp;hl=pt_BR" target="_blank" rel="noopener">Downloader no Google Play</a>
+          </div>
+          <span class="hint">Entre com a mesma conta da TV e escolha o aparelho em “Entregar para” / “Instalar em”.</span></li>
         <li>Libere a instalação de apps do Downloader:
           <br>• <b>Fire Stick:</b> Configurações → Meu Fire TV → Opções do desenvolvedor → Instalar apps desconhecidos.
           <br>• <b>Android TV / Google TV:</b> Configurações → Apps → Segurança e restrições → Fontes desconhecidas.</li>
